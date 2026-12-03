@@ -1,0 +1,16 @@
+{
+  "name": "osumare-task-api",
+  "version": "1.0.0",
+  "description": "In-memory Task Management REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
